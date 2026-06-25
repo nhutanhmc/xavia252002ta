@@ -1,0 +1,7 @@
+{
+  "name": "seo-audit",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": { "seo-audit": "seo-audit.js" },
+  "dependencies": { "cheerio": "^1.0.0" }
+}
